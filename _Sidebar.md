@@ -13,3 +13,14 @@
 * [Technical Design Document](https://github.com/SweetTeaStudioMatt/CursedWaters/wiki/Game-Design-Artifacts---Cursed-Waters---Technical-Design-Document)
 * [Early Design Idea Notes](https://github.com/SweetTeaStudioMatt/CursedWaters/wiki/Game-Design-Artifacts---Cursed-Waters-(early-notes))
 
+**Game Writing Artifacts**
+
+* [Cards](https://github.com/SweetTeaStudioMatt/CursedWaters/wiki/Game-Writing-Artifacts---Cards)
+* [Main Story Arc](https://github.com/SweetTeaStudioMatt/CursedWaters/wiki/Game-Writing-Artifacts---Main-Story-Arc)
+* [Quest Stories](https://github.com/SweetTeaStudioMatt/CursedWaters/wiki/Game-Writing-Artifacts---Quest-Stories)
+
+**Game Art Artifacts**
+
+**Game Audio Artifacts**
+
+**Game Programming Artifacts**
