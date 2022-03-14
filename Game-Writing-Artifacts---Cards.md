@@ -1,0 +1,11 @@
+1. Cannon Fire
+Damage: 5-20dmg
+Potential to Crit: 2%
+
+2. Ice Cannonball
+???
+???
+
+3. Harpoon
+???
+???
