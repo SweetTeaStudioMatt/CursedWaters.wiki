@@ -12,3 +12,4 @@
 * [Design snapshot from March 2, 2022](https://github.com/SweetTeaStudioMatt/CursedWaters/wiki/Game-Design-Artifacts---Cursed-Waters---March-2,-2022-snapshot)
 * [Technical Design Document](https://github.com/SweetTeaStudioMatt/CursedWaters/wiki/Game-Design-Artifacts---Cursed-Waters---Technical-Design-Document)
 * [Early Design Idea Notes](https://github.com/SweetTeaStudioMatt/CursedWaters/wiki/Game-Design-Artifacts---Cursed-Waters-(early-notes))
+
